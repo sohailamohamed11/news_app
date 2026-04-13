@@ -1,0 +1,19 @@
+{
+  "appName": "الأخبار",
+  "home": "الصفحة الرئيسية",
+  "newsApp": "تطبيق الأخبار",
+  "goToHome": "الذهاب إلي الصفحة الرئيسية",
+  "theme": "السمة",
+  "language": "اللغة",
+  "darkMode": "المظهر الداكن",
+  "lightMode": "المظهر المضئ",
+  "english": "اللغة الإنجليزية",
+  "arabic": "اللغة العربية",
+  "goodMorning": "صباح الخير \nإليك بعض الأخبار لك",
+  "viewAll": "عرض الكل",
+  "viewFullArticle": "عرض تفاصيل الخبر",
+  "search": "بحث",
+  "searchScreen": "صفحة البحث",
+  "noArticleFound": "لا يوجد خبر بهذا العنوان",
+  "searchForArticle": "ابحث عن خبر"
+}

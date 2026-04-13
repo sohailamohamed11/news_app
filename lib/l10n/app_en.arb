@@ -1,0 +1,19 @@
+{
+  "appName": "News",
+  "home": "Home",
+  "newsApp": "News App",
+  "goToHome": "Go To Home",
+  "theme": "Theme",
+  "language": "Language",
+  "darkMode": "Dark Mode",
+  "lightMode": "Light Mode",
+  "english": "English",
+  "arabic": "Arabic",
+  "goodMorning": "Good Morning\nHere is Some News For You",
+  "viewAll": "View All",
+  "viewFullArticle": "View Full Article",
+  "search": "Search",
+  "searchScreen": "Search Screen",
+  "noArticleFound": "No Article Found",
+  "searchForArticle": "Search For Article"
+}
